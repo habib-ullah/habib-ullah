@@ -120,14 +120,6 @@ Superior University – Pakistan
 
 ---
 
-# 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=habib-ullah&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=habib-ullah&layout=compact)
-
----
-
 # 📫 Contact
 
 LinkedIn  
